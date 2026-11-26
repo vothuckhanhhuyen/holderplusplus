@@ -1,0 +1,10 @@
+# Tested with Python 3.11.14, PyTorch 2.4.0 (CUDA 12.4)
+torch==2.4.0
+torchvision==0.19.0
+numpy==2.3.5
+scipy==1.16.3
+scikit-learn==1.8.0
+matplotlib==3.9.4
+imageio==2.37.2
+tqdm==4.67.1
+wandb==0.23.1
