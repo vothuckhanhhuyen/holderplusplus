@@ -1,4 +1,4 @@
-<h2 align="center">Hölder++: Improving the Quality-Coherence Trade-off in Multimodal VAEs</h2>
+<h2 align="center">Hölder++: Improving the Quality-Coherence Trade-off<br>in Multimodal VAEs</h2>
 <p align="center"><a href="https://vothuckhanhhuyen.github.io">Huyen Vo</a> · <a href="https://machinelearning.uni-saarland.de/maria-martinez-garcia/">María Martínez-García</a> · <a href="https://machinelearning.uni-saarland.de/isabel-valera/">Isabel Valera</a></p>
 
 <p align="center"><a href="https://proceedings.mlr.press/v306/vo26a.html"><img src="https://img.shields.io/badge/ICML-2026-b31b1b.svg" height="28" alt="ICML 2026"></a> <a href="requirements.txt"><img src="https://img.shields.io/badge/python-3.11-3776AB?logo=python&logoColor=white" height="28" alt="Python"></a> <a href="https://pytorch.org/"><img src="https://img.shields.io/badge/PyTorch-core-EE4C2C?logo=pytorch&logoColor=white" height="28" alt="PyTorch"></a> <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-green.svg" height="28" alt="License: Apache 2.0"></a></p>
