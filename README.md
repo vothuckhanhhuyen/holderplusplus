@@ -10,7 +10,7 @@ Official PyTorch implementation of **Hölder++**, published at **ICML 2026**. H�
 2. an extended architecture that models **distinct shared and private** (i.e., modality-specific) representations (**Hölder+**); and
 3. **hierarchical inference** that further enhances the disentanglement between the shared and private representations (**Hölder++**).
 
-The repository contains the CUBICC (bird images and captions, eight species) experiments of the paper, including the clustering versions CHölder+/CHölder++ and all baselines.
+The repository contains the CUBICC experiments of the paper, including the clustering versions CHölder+/CHölder++ and all baselines.
 
 <p align="center"><img src="figures/cubicc_clustering_joint_vs_m0_m1_all_points.png" width="100%" alt="Clustering ACC, NMI and ARI on CUBICC"></p>
 
