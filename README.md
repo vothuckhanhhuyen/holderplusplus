@@ -65,7 +65,7 @@ If you find this work useful, please cite:
 ```bibtex
 @InProceedings{pmlr-v306-vo26a,
   title     = {H{\"o}lder++: Improving the Quality-Coherence Trade-off in Multimodal {VAE}s},
-  author    = {Vo, Huyen and Mart\'{\i}nez-Garc\'{\i}a, Mar\'{\i}a and Valera, Isabel},
+  author    = {Vo, Huyen Thuc Khanh and Mart\'{\i}nez-Garc\'{\i}a, Mar\'{\i}a and Valera, Isabel},
   booktitle = {Proceedings of the 43rd International Conference on Machine Learning},
   pages     = {124085--124107},
   year      = {2026},
@@ -74,6 +74,7 @@ If you find this work useful, please cite:
   publisher = {PMLR},
   url       = {https://proceedings.mlr.press/v306/vo26a.html}
 }
+
 ```
 
 ## Contact
